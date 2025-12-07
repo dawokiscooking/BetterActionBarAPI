@@ -1,0 +1,5 @@
+name: BetterActionBarAPI
+description: A better version of ActionBarAPI
+main: com.connorlinfoot.actionbarapi.ActionBarAPI
+version: 1.0
+api-version: 1.13
